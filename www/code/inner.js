@@ -189,6 +189,8 @@ define([
         var $codeMirrorContainer = $('#cp-app-code-container');
         var $codeMirror = $('.CodeMirror');
 
+        $previewContainer.remove();
+
         $('<img>', {
             src: '/customize/CryptPad_logo_grey.svg',
             alt: '',

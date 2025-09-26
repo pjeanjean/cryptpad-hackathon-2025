@@ -1003,7 +1003,7 @@ define([
                 'style-src': ["'unsafe-inline'", "'self'", $outer],
                 'font-src': ["'self'", 'data:', $outer],
                 'child-src': [$outer],
-                'frame-src': ["'self'", 'blob:', $sandbox],
+                'frame-src': ["'*'", 'blob:'],
                 'script-src': ["'self'", 'resource:', $outer,
                     "'unsafe-eval'",
                     "'unsafe-inline'",
@@ -1046,7 +1046,7 @@ define([
                 'style-src': ["'unsafe-inline'", "'self'", $outer],
                 'font-src': ["'self'", 'data:', $outer],
                 'child-src': [$outer],
-                'frame-src': ["'self'", 'blob:', $sandbox],
+                'frame-src': ["'*'", 'blob:'],
                 'script-src': ["'self'", 'resource:', $outer],
                 'connect-src': [
                     "'self'",

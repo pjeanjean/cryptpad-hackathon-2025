@@ -869,14 +869,19 @@ define([
         };
 
         nThen(function (waitFor) {
+            console.log("39");
             UI.addLoadingScreen();
             SFCommon.create(waitFor(function (c) { common = c; }));
         }).nThen(function (waitFor) {
+            console.log("40");
             common.getSframeChannel().onReady(waitFor());
         }).nThen(function (waitFor) {
+            console.log("41");
             //Test.registerInner(common.getSframeChannel());
             common.handleNewFile(waitFor);
+            console.log("42");
         }).nThen(function (waitFor) {
+            console.log("43");
             cpNfInner = common.startRealtime({
                 // really basic operational transform
                 patchTransformer: options.patchTransformer || ChainPad.SmartJSONTransformer,
@@ -1010,6 +1015,7 @@ define([
             var $hist = UIElements.getEntryFromButton($histButton);
             toolbar.$drawer.append($hist);
 
+            console.log("87");
             var $snapshotButton = common.createButton('snapshots', true, {
                 remove: deleteSnapshot,
                 make: makeSnapshot,
@@ -1065,6 +1071,7 @@ define([
 
             createFilePicker();
 
+            console.log("88");
             cb(Object.freeze({
                 // Register an event to be informed of a content update coming from remote
                 // This event will pass you the object.

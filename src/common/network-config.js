@@ -14,7 +14,7 @@ const factory = (ApiConfig = {}) => {
         var path = ApiConfig.websocketPath || '/cryptpad_websocket';
         if (/^ws{1,2}:\/\//.test(path)) { return path; }
 
-        var l = new URL(origin || globalThis?.location?.href || ApiConfig.httpUnsafeOrigin);
+        var l = new URL(origin || ApiConfig.httpUnsafeOrigin || globalThis?.location?.href);
         if (origin) {
             l.href = origin;
         }

@@ -134,6 +134,8 @@ define(req, function(AppConfig, Default, Language) {
         }
     };
 
+    Messages.type.cristal = "Cristal Wiki";
+
     return Messages;
 
 });
